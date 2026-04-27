@@ -1,0 +1,40 @@
+<view class="container">
+  <!-- 自定义导航栏 -->
+  <view class="custom-nav-bar">
+
+  </view>
+  <view class="search-input-container">
+    <input class="search-input" placeholder="搜索海鲜商品" bindinput="onInput" value="{{keyword}}"></input>
+    <button class="search-button" bindtap="search">搜索</button>
+  </view>
+  
+  <view class="search-history" wx:if="{{showHistory}}">
+    <view class="history-title">搜索历史</view>
+    <view class="history-list">
+      <view wx:for="{{historyList}}" wx:key="index" class="history-item" bindtap="selectHistory" data-name="{{item}}">{{item}}</view>
+    </view>
+    <button class="clear-history" bindtap="clearHistory">清空历史</button>
+  </view>
+  
+  <view class="search-result" wx:if="{{showResult}}">
+    <view class="result-title">搜索结果</view>
+    <view class="goods-list">
+      <view wx:for="{{searchResult}}" wx:key="id" class="goods-item">
+        <navigator url="/pages/detail/detail?id={{item.id}}" class="goods-link">
+          <view class="goods-image">
+            <image src="{{item.image}}" mode="aspectFill"></image>
+          </view>
+          <view class="goods-info">
+            <text class="goods-name">{{item.name}}</text>
+            <text class="goods-price">¥{{item.price}}</text>
+          </view>
+        </navigator>
+      </view>
+    </view>
+    <view class="no-result" wx:if="{{searchResult.length === 0}}">
+      <text>未找到相关商品</text>
+    </view>
+  </view>
+  
+  <float-button />
+</view>

@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "加入海鲜交流群",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "float-button": "../../components/floatButton/floatButton"
+  }
+}

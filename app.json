@@ -1,0 +1,31 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/detail/detail",
+
+    "pages/combo/combo",
+    "pages/qrcode/qrcode"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ff4d4f",
+    "navigationBarTitleText": "小邱香煎鲅鱼",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/combo/combo",
+        "text": "套餐礼盒"
+      }
+    ],
+    "backgroundColor": "#ffffff",
+    "selectedColor": "#ff4d4f",
+    "color": "#666666"
+  },
+  "sitemapLocation": "sitemap.json"
+}

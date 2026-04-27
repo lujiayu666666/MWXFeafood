@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "精品礼盒",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "float-button": "../../components/floatButton/floatButton"
+  }
+}

@@ -1,0 +1,232 @@
+/* 搜索页面样式优化 */
+
+.container {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* 优化搜索输入区域 */
+.search-input-container {
+  display: flex;
+  padding: 20rpx;
+  background-color: #ffffff;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+  border-radius: 0 0 16rpx 16rpx;
+}
+
+.search-input {
+  flex: 1;
+  height: 72rpx;
+  background-color: #f0f0f0;
+  border-radius: 36rpx;
+  padding: 0 30rpx;
+  font-size: 28rpx;
+  transition: all 0.3s ease;
+}
+
+.search-input:focus {
+  background-color: #e8e8e8;
+  box-shadow: inset 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+
+/* 优化搜索按钮 */
+.search-button {
+  width: 130rpx;
+  height: 72rpx;
+  background: linear-gradient(135deg, #ff4d4f 0%, #ff7a7a 100%);
+  color: #ffffff;
+  font-size: 28rpx;
+  font-weight: 600;
+  border-radius: 36rpx;
+  margin-left: 20rpx;
+  transition: all 0.3s ease;
+  box-shadow: 0 4rpx 12rpx rgba(255, 77, 79, 0.3);
+}
+
+.search-button:hover {
+  transform: translateY(-2rpx);
+  box-shadow: 0 6rpx 16rpx rgba(255, 77, 79, 0.4);
+}
+
+/* 优化搜索历史区域 */
+.search-history {
+  padding: 24rpx;
+  background-color: #ffffff;
+  margin-top: 16rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+}
+
+.history-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+}
+
+.history-title::before {
+  content: '';
+  width: 8rpx;
+  height: 28rpx;
+  background: linear-gradient(135deg, #ff4d4f 0%, #ff7a7a 100%);
+  border-radius: 4rpx;
+  margin-right: 12rpx;
+}
+
+/* 优化历史记录列表 */
+.history-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: 20rpx;
+  gap: 16rpx;
+}
+
+.history-item {
+  padding: 12rpx 24rpx;
+  background-color: #f8f9fa;
+  border-radius: 24rpx;
+  font-size: 24rpx;
+  color: #666666;
+  transition: all 0.3s ease;
+  border: 2rpx solid #f0f0f0;
+}
+
+.history-item:hover {
+  background-color: #e9ecef;
+  border-color: #dee2e6;
+  transform: translateY(-2rpx);
+}
+
+/* 优化清除历史按钮 */
+.clear-history {
+  width: 100%;
+  background-color: #f8f9fa;
+  color: #666666;
+  font-size: 26rpx;
+  padding: 16rpx;
+  border-radius: 12rpx;
+  transition: all 0.3s ease;
+  border: 2rpx solid #f0f0f0;
+}
+
+.clear-history:hover {
+  background-color: #e9ecef;
+  color: #495057;
+  border-color: #dee2e6;
+}
+
+/* 优化搜索结果区域 */
+.search-result {
+  padding: 24rpx;
+  background-color: #ffffff;
+  margin-top: 16rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+}
+
+.result-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 20rpx;
+  display: flex;
+  align-items: center;
+}
+
+.result-title::before {
+  content: '';
+  width: 8rpx;
+  height: 28rpx;
+  background: linear-gradient(135deg, #1890ff 0%, #40a9ff 100%);
+  border-radius: 4rpx;
+  margin-right: 12rpx;
+}
+
+/* 优化搜索结果商品列表 */
+.goods-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+}
+
+.goods-item {
+  flex: 1 1 calc(50% - 8rpx);
+  margin: 0;
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.goods-item:hover {
+  transform: translateY(-4rpx);
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.12);
+}
+
+/* 优化商品图片 */
+.goods-image {
+  width: 100%;
+  height: 280rpx;
+  overflow: hidden;
+  border-radius: 16rpx 16rpx 0 0;
+}
+
+.goods-image image {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.goods-link:hover .goods-image image {
+  transform: scale(1.05);
+}
+
+/* 优化商品信息 */
+.goods-info {
+  padding: 20rpx;
+}
+
+.goods-name {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 12rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 40rpx;
+}
+
+.goods-price {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #ff4d4f;
+  background: linear-gradient(135deg, #ff4d4f 0%, #ff7a7a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* 优化无结果提示 */
+.no-result {
+  padding: 80rpx 0;
+  text-align: center;
+  font-size: 28rpx;
+  color: #999999;
+  background-color: #ffffff;
+  margin: 16rpx 24rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+}
+
+.no-result::before {
+  content: '🔍';
+  display: block;
+  font-size: 80rpx;
+  margin-bottom: 20rpx;
+  opacity: 0.5;
+}

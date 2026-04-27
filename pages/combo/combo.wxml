@@ -1,0 +1,34 @@
+<view class="container">
+  <!-- 自定义导航栏 -->
+  <view class="custom-nav-bar">
+
+  </view>
+  <view class="banner">
+    <image src="https://qcloud.dpfile.com/pc/YBa2sQ20x_NjKFMpzMc6J7GfeP8gLhlb3ExZ7iESlwchzWtKDKiA3Ij70zXO-SRa.jpgp" mode="aspectFill"></image>
+  </view>
+  
+  <view class="section">
+    <view class="section-title">
+      <text>精选套餐</text>
+    </view>
+    <view class="combo-list">
+      <view wx:for="{{comboList}}" wx:key="id" class="combo-item">
+        <navigator url="/pages/detail/detail?id={{item.id}}" class="combo-link">
+          <view class="combo-image">
+            <image src="{{item.image}}" mode="aspectFill"></image>
+            <view wx:if="{{index < 2}}" class="combo-tag">精选</view>
+          </view>
+          <view class="combo-info">
+            <view class="combo-header-row">
+              <text class="combo-name">{{item.name}}</text>
+              <text class="combo-price">¥{{item.price}}</text>
+            </view>
+            <text class="combo-description">{{item.description}}</text>
+          </view>
+        </navigator>
+      </view>
+    </view>
+  </view>
+  
+  <float-button />
+</view>

@@ -1,0 +1,431 @@
+/* app.wxss */
+
+/* 全局样式 */
+page {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* 通用容器样式 */
+.container {
+      background-color: #f5f5f5;
+  width: 100%;
+  min-height: 100vh;
+
+}
+
+/* 自定义导航栏样式 */
+.custom-nav-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 88rpx;
+  background: linear-gradient(to bottom, rgba(255, 77, 79, 0.9) 0%, rgba(255, 122, 122, 0.8) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  backdrop-filter: blur(10rpx);
+  -webkit-backdrop-filter: blur(10rpx);
+}
+
+.nav-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 2rpx 4rpx rgba(0, 0, 0, 0.3);
+}
+
+/* 页面内容偏移，避免被导航栏遮挡 */
+.container {
+  padding-top: 88rpx;
+}
+
+/* 通用标题样式 */
+.section-title {
+  padding: 24rpx 20rpx;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+  background: linear-gradient(135deg, #fff1f2 0%, #fef2f2 100%);
+  border-bottom: none;
+  border-radius: 12rpx 12rpx 0 0;
+  margin: 0 20rpx;
+  margin-top: 20rpx;
+  box-shadow: 0 2rpx 8rpx rgba(244, 67, 54, 0.1);
+}
+
+/* 通用列表样式 */
+.goods-list,
+.combo-list {
+  padding: 20rpx;
+  background-color: #ffffff;
+  margin-top: -1rpx;
+  border-radius: 0 0 12rpx 12rpx;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+}
+
+/* 通用项样式 */
+.goods-item,
+.combo-item {
+  margin-bottom: 24rpx;
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.goods-item:hover,
+.combo-item:hover {
+  transform: translateY(-4rpx);
+  box-shadow: 0 8rpx 24rpx rgba(0, 0, 0, 0.12);
+}
+
+/* 通用链接样式 */
+.goods-link,
+.combo-link {
+  display: block;
+}
+
+/* 通用图片样式 */
+.goods-image,
+.combo-image {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 16rpx 16rpx 0 0;
+}
+
+.goods-image image,
+.combo-image image {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.goods-link:hover .goods-image image,
+.combo-link:hover .combo-image image {
+  transform: scale(1.05);
+}
+
+/* 通用信息样式 */
+.goods-info,
+.combo-info {
+  padding: 20rpx;
+}
+
+/* 通用名称样式 */
+.goods-info,
+.combo-info {
+  padding: 16rpx;
+}
+
+.goods-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+
+.goods-name,
+.combo-name {
+  flex: 1;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-right: 12rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.goods-description {
+  display: block;
+  font-size: 20rpx;
+  color: #666666;
+  margin-bottom: 8rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.goods-price,
+.combo-price {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #ff4d4f;
+  background: linear-gradient(135deg, #ff4d4f 0%, #ff7a7a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  white-space: nowrap;
+}
+
+/* 通用价格样式 */
+/* 已在上方定义，此处保留注释 */
+
+/* 通用按钮样式 */
+button {
+  border-radius: 12rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2rpx);
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.15);
+}
+
+/* 轮播图样式 */
+.banner {
+  margin: 20rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+}
+
+/* 首页banner容器样式 */
+.banner-container {
+  width: 100%;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+
+.banner-wrapper {
+  width: 100%;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.12);
+}
+
+.banner-item {
+  width: 100%;
+  height: 100%;
+}
+
+.banner-card {
+  position: relative;
+  width: 100%;
+  height: 400rpx;
+  overflow: hidden;
+  border-radius: 16rpx;
+}
+
+.banner-card image {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+
+.banner-card:hover image {
+  transform: scale(1.05);
+}
+
+.banner-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 40rpx 30rpx;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  color: #ffffff;
+}
+
+.banner-title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: bold;
+  margin-bottom: 12rpx;
+  text-shadow: 0 2rpx 4rpx rgba(0, 0, 0, 0.5);
+}
+
+.banner-subtitle {
+  display: block;
+  font-size: 24rpx;
+  opacity: 0.9;
+  text-shadow: 0 1rpx 2rpx rgba(0, 0, 0, 0.5);
+}
+
+/* 春节特惠精品礼盒样式 */
+.special-section {
+  margin: 0 20rpx 20rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+}
+
+.special-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 20rpx;
+  background: linear-gradient(135deg, #ff4d4f 0%, #ff7a7a 100%);
+  color: #ffffff;
+}
+
+.special-title {
+  font-size: 28rpx;
+  font-weight: bold;
+}
+
+.special-more {
+  font-size: 24rpx;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.special-grid {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #ffffff;
+}
+
+.special-item {
+  width: 50%;
+  padding: 16rpx;
+  box-sizing: border-box;
+}
+
+.special-link {
+  display: block;
+  width: 100%;
+  border-radius: 12rpx;
+  overflow: hidden;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.special-link:hover {
+  transform: translateY(-4rpx);
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.12);
+}
+
+.special-image {
+  position: relative;
+  width: 100%;
+  height: 240rpx;
+  overflow: hidden;
+}
+
+.special-image image {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s ease;
+}
+
+.special-link:hover .special-image image {
+  transform: scale(1.05);
+}
+
+.special-info {
+  padding: 16rpx;
+}
+
+.special-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+
+.special-name {
+  flex: 1;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-right: 12rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.special-price {
+  font-size: 28rpx;
+  font-weight: bold;
+  color: #ff4d4f;
+  background: linear-gradient(135deg, #ff4d4f 0%, #ff7a7a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  white-space: nowrap;
+}
+
+.special-description {
+  display: block;
+  font-size: 20rpx;
+  color: #666666;
+  margin-bottom: 8rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 热卖标签样式 */
+.hot-tag {
+  position: absolute;
+  top: 12rpx;
+  right: 12rpx;
+  background: linear-gradient(135deg, #ff4d4f 0%, #ff7a7a 100%);
+  color: #ffffff;
+  font-size: 20rpx;
+  font-weight: bold;
+  padding: 6rpx 12rpx;
+  border-radius: 16rpx;
+  box-shadow: 0 2rpx 8rpx rgba(255, 77, 79, 0.3);
+  z-index: 10;
+}
+
+/* 搜索栏样式 */
+.search-bar {
+  padding: 20rpx;
+  background: linear-gradient(135deg, #fff1f2 0%, #fef2f2 100%);
+  border-radius: 0 0 20rpx 20rpx;
+  box-shadow: 0 2rpx 8rpx rgba(244, 67, 54, 0.1);
+}
+
+/* 商品详情页样式 */
+.goods-description {
+ display: block;
+  font-size: 20rpx;
+  color: #666666;
+  margin-bottom: 8rpx;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+.share-section {
+  margin: 20rpx;
+  padding: 24rpx;
+  background-color: #ffffff;
+  border-radius: 16rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+}
+
+/* 微交互效果 */
+.goods-item,
+.combo-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.goods-item::after,
+.combo-item::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  transition: left 0.6s ease;
+}
+
+.goods-item:hover::after,
+.combo-item:hover::after {
+  left: 100%;
+}

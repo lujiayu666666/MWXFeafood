@@ -1,0 +1,80 @@
+<view class="container">
+  <!-- 自定义导航栏 -->
+  <view class="custom-nav-bar">
+    <text class="nav-title"></text>
+  </view>
+  
+  <view class="banner-container">
+    <view class="banner-wrapper">
+      <swiper autoplay="{{true}}" interval="3000" duration="800" indicator-dots="{{true}}" indicator-color="rgba(255, 255, 255, 0.6)" indicator-active-color="#ffffff" circular="{{true}}" >
+        <swiper-item bindtap="previewBanner" data-index="0" class="banner-item">
+          <view class="banner-card">
+            <image src="https://qcloud.dpfile.com/pc/snGXnIwSRAhmHA3-0ivmUygAZDxRJIWfZWIGyJ5NkKisfWWKjeR04hCwf35kAbTw.jpg" mode="aspectFill"></image>
+           
+          </view>
+        </swiper-item>
+        <swiper-item bindtap="previewBanner" data-index="1" class="banner-item">
+          <view class="banner-card">
+            <image src="https://qcloud.dpfile.com/pc/58UmOS40ns1Y9MzUFTlG5BH7c7Lsg8rAKpnlYQZRwEuztIovP0BrKDTdf2ycVz5i.jpg" mode="aspectFill"></image>
+            
+          </view>
+        </swiper-item>
+        <swiper-item bindtap="previewBanner" data-index="2" class="banner-item">
+          <view class="banner-card">
+            <image src="https://pic.ibaotu.com/00/78/11/86F888piC5UI.jpg-0.jpg!ww7006" mode="aspectFill"></image>
+            
+          </view>
+        </swiper-item>
+      </swiper>
+    </view>
+  </view>
+  
+  <view class="special-section">
+    <view class="special-header">
+      <text class="special-title">春节特惠 精品礼盒</text>
+    </view>
+    <view class="special-grid">
+      <view wx:for="{{comboList}}" wx:key="id" class="special-item">
+        <navigator url="/pages/detail/detail?id={{item.id}}" class="special-link">
+          <view class="special-image">
+            <image src="{{item.image}}" mode="aspectFill"></image>
+            <view wx:if="{{index < 2}}" class="hot-tag">热卖</view>
+          </view>
+          <view class="special-info">
+            <view class="special-header-row">
+              <text class="special-name">{{item.name}}</text>
+              <text class="special-price">¥{{item.price}}</text>
+            </view>
+            <text class="special-description">{{item.description}}</text>
+          </view>
+        </navigator>
+      </view>
+    </view>
+  </view>
+  
+  <view class="special-section">
+   <view class="special-header">
+      <text class="special-title">热门海鲜</text>
+    </view>
+
+    <view class="goods-list">
+      <view wx:for="{{goodsList}}" wx:key="id" class="goods-item">
+        <navigator url="/pages/detail/detail?id={{item.id}}" class="goods-link">
+          <view class="goods-image">
+            <image src="{{item.image}}" mode="aspectFill"></image>
+            <view wx:if="{{index < 3}}" class="hot-tag">热卖</view>
+          </view>
+          <view class="goods-info">
+            <view class="goods-header-row">
+              <text class="goods-name">{{item.name}}</text>
+              <text class="goods-price">¥{{item.price}}</text>
+            </view>
+            <text class="goods-description">{{item.description}}</text>
+          </view>
+        </navigator>
+      </view>
+    </view>
+  </view>
+  
+  <float-button />
+</view>

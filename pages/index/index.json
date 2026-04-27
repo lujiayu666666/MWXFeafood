@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "小邱香煎鲅鱼",
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "float-button": "../../components/floatButton/floatButton"
+  }
+}

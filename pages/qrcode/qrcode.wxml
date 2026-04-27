@@ -1,0 +1,14 @@
+<view class="container">
+  <!-- 自定义导航栏 -->
+  <view class="custom-nav-bar">
+
+  </view>
+  <view class="qrcode-container">
+    <image src="./qr.png" mode="aspectFill" class="qrcode-image" bindtap="previewQrcode"></image>
+    <text class="qrcode-tip">长按图片识别二维码进群</text>
+    <text class="qrcode-desc">加入海鲜优惠群，获取最新优惠信息</text>
+    <view class="qrcode-footer">
+      <text>群内定期上新海鲜以及分享优惠活动</text>
+    </view>
+  </view>
+</view>
